@@ -51,7 +51,7 @@ export default function Header() {
     <header className={`sticky top-0 z-50 backdrop-blur-xl transition-colors ${d ? 'bg-ink/70' : 'border-b border-line/70 bg-white/90'} ${dark ? '-mb-[76px]' : ''}`} style={{ height: 76 }}>
       <div className="wrap flex h-full items-center justify-between">
         <Link href="/" aria-label="BudgetBridge home" className="shrink-0">
-          <Image src={d ? '/logo-dark.png' : '/logo.png'} alt="BudgetBridge" width={160} height={35} priority className="h-[35px] w-auto" />
+          <Image src={d ? '/logo-dark-v2.png' : '/logo-v2.png'} alt="BudgetBridge" width={160} height={35} priority className="h-[35px] w-auto" />
         </Link>
         <nav className="hidden items-center gap-7 lg:flex">
           <Drop label="Solutions" dark={d}><Mega cols={NAV.solutions.cols} /></Drop>

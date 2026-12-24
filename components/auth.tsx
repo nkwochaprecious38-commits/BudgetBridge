@@ -9,7 +9,7 @@ function Shell({ title, sub, children, foot }: { title: string; sub: string; chi
   return (
     <div className="grid min-h-screen lg:grid-cols-2">
       <div className="flex flex-col justify-center px-6 py-12 sm:px-16">
-        <Link href="/"><Image src="/logo.png" alt="BudgetBridge" width={170} height={37} className="mb-12 h-[37px] w-auto" /></Link>
+        <Link href="/"><Image src="/logo-v2.png" alt="BudgetBridge" width={170} height={37} className="mb-12 h-[37px] w-auto" /></Link>
         <h1 className="text-[32px] font-medium tracking-tight">{title}</h1><p className="mb-8 mt-2 text-[15px] text-ink/60">{sub}</p>
         <div className="max-w-md">{children}</div><div className="mt-8 max-w-md text-[14px] text-ink/60">{foot}</div>
       </div>
