@@ -19,13 +19,13 @@ export function Faq({ items, title = 'FAQ' }: { items: [string, string][]; title
     </div></section>
   );
 }
-export function CtaBand({ title = 'See BudgetBridge in action', text = 'Get a tailored walkthrough built around your team’s plans and workflows.', cta = 'Request demo', href = '/request-demo' }: { title?: string; text?: string; cta?: string; href?: string }) {
+export function CtaBand({ title = 'Try BudgetBridge today', text = 'Start a free trial and build your first budget in minutes.', cta = 'Start free trial', href = '/signup' }: { title?: string; text?: string; cta?: string; href?: string }) {
   return (
     <section className="py-6 sm:py-10"><div className="wrap">
       <div className="hero-bg relative overflow-hidden rounded-[32px] px-8 py-16 text-center text-white sm:py-20">
         <h2 className="h2 mx-auto max-w-3xl">{title}</h2>
         <p className="mx-auto mt-5 max-w-xl text-[17px] text-white/70">{text}</p>
-        <div className="mt-8 flex flex-wrap justify-center gap-3"><Link href={href} className="btn-pink">{cta}<ArrowRight size={16} /></Link><Link href="/signup" className="btn-ghost-d">Start free trial</Link></div>
+        <div className="mt-8 flex flex-wrap justify-center gap-3"><Link href={href} className="btn-pink">{cta}<ArrowRight size={16} /></Link><Link href="/company/contact" className="btn-ghost-d">Contact us</Link></div>
       </div>
     </div></section>
   );

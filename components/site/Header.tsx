@@ -64,7 +64,7 @@ export default function Header() {
         <div className="hidden items-center gap-5 lg:flex">
           <Link href="/resources/excel-templates" aria-label="Search" className={d ? 'text-white/80' : 'text-ink/70'}><Search size={18} /></Link>
           <Link href="/login" className={link}>Login</Link>
-          <Link href="/request-demo" className="btn-pink !px-5 !py-2.5">Request demo</Link>
+          <Link href="/signup" className="btn-pink !px-5 !py-2.5">Start free trial</Link>
         </div>
         <button aria-label="Menu" onClick={() => setOpen(!open)} className={`lg:hidden ${d ? 'text-white' : 'text-ink'}`}>{open ? <X /> : <Menu />}</button>
       </div>
@@ -77,7 +77,7 @@ export default function Header() {
             </div>
           ))}
           {[['Pricing', '/pricing'], ['Customer Stories', '/customers']].map(([t, h]) => <Link key={h} href={h} className="block border-b border-line py-4 text-[16px] font-medium">{t}</Link>)}
-          <div className="mt-6 flex gap-3"><Link href="/login" className="btn-ghost flex-1">Login</Link><Link href="/request-demo" className="btn-pink flex-1">Request demo</Link></div>
+          <div className="mt-6 flex gap-3"><Link href="/login" className="btn-ghost flex-1">Login</Link><Link href="/signup" className="btn-pink flex-1">Start free trial</Link></div>
         </div>
       )}
     </header>

@@ -12,6 +12,6 @@ export default function Pricing() {
     </div></div></section>
     <section className="pb-20"><div className="wrap"><h2 className="h2 mb-3">What would you build first?</h2><p className="lede mb-10 max-w-2xl">Pick a workflow and see the app your Forward-Deployed Financial Engineers build around it, on your own data.</p><WhatFirst /></div></section>
     <Faq title="Billing FAQ" items={[['Can I change plans?', 'Yes. Pick a different plan from your billing page at any time; access updates once Stripe confirms payment.'], ['Is there a free trial?', 'Every new account starts with a free trial workspace so you can explore before paying.'], ['What are AI credits?', 'Each AI assistant answer uses one credit. Credits reset monthly with your plan.'], ['Which payment methods work?', 'Cards and wallets supported by Stripe Checkout.']]} />
-    <CtaBand title="See our AI Connector in action" text="Get a tailored walkthrough built around your team’s plans and pricing." cta="Request Quote" />
+    <CtaBand title="Not sure which plan fits?" text="Talk to us about your team’s needs and we’ll point you to the right plan." cta="Contact us" href="/company/contact" />
   </>);
 }

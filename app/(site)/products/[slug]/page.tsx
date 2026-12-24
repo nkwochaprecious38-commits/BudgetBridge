@@ -10,7 +10,7 @@ export default function Product({ params }: { params: { slug: string } }) {
   return (<>
     <section className="hero-bg -mt-[76px] pt-[76px] text-white"><div className="wrap py-20 sm:py-28">
       <h1 className="h1 max-w-3xl !font-light">{p.h1}</h1><p className="mt-6 max-w-2xl text-[18px] text-white/65">{p.lede}</p>
-      <div className="mt-8 flex flex-wrap gap-3"><Link href="/request-demo" className="btn-pink">Request demo</Link><Link href="/signup" className="btn-ghost-d">Start free trial</Link></div>
+      <div className="mt-8 flex flex-wrap gap-3"><Link href="/signup" className="btn-pink">Start free trial</Link><Link href="/pricing" className="btn-ghost-d">See pricing</Link></div>
       <div className="mt-14"><StatsRow dark items={p.stats} /></div>
     </div></section>
     <section className="py-20 sm:py-28"><div className="wrap"><h2 className="h2 max-w-3xl">{p.tagline}</h2><p className="lede mt-5 max-w-2xl">Automate the data grunt work. Keep the models you have spent years perfecting. Get the speed your business needs from the tools you already know.</p></div></section>

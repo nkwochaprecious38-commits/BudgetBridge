@@ -13,7 +13,7 @@ export default function Home() {
           <Link href="/signup" className="mb-7 inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-4 py-1.5 text-[12px] text-white/75"><b className="font-medium text-pink">30-day opt-out.</b> We’re certain you’ll love it. <ArrowRight size={12} className="text-pink" /></Link>
           <h1 className="text-[44px] font-light leading-[1.05] tracking-[-0.035em] sm:text-[62px] lg:text-[68px]">Finally, a Finance Platform Built Around Your Team.</h1>
           <p className="mt-6 max-w-xl text-[17px] leading-[1.7] text-white/65 sm:text-[18px]">Ready-made solutions, tailored apps and AI agents, built by our finance experts on BridgeOS: one governed foundation for your numbers.</p>
-          <div className="mt-8 flex flex-wrap gap-3"><Link href="/request-demo" className="btn-pink">Request demo</Link><Link href="/signup" className="btn-ghost-d">See it in action</Link></div>
+          <div className="mt-8 flex flex-wrap gap-3"><Link href="/signup" className="btn-pink">Start free trial</Link><Link href="/pricing" className="btn-ghost-d">See it in action</Link></div>
           <div className="mt-6 flex flex-wrap items-center gap-x-7 gap-y-2 text-[13px] text-white/45"><span className="mt-8">Built on</span><b className="mt-8 text-white/85">Supabase</b><b className="mt-8 text-white/85">Google Gemini</b><b className="mt-8 text-white/85">Stripe</b></div>
         </div>
         <div className="flex justify-center lg:justify-end"><PhoneCard /></div>

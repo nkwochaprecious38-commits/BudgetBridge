@@ -32,7 +32,7 @@ export function ProblemTabs() {
       <div className="flex gap-2 overflow-x-auto pb-2 lg:flex-col lg:overflow-visible lg:pb-0">
         {PROBLEMS.map((x, n) => { const I = ICONS[n]; return (
           <button key={x.id} onClick={() => setI(n)} className={`flex shrink-0 items-center gap-3 rounded-xl px-4 py-3 text-left text-[14px] font-medium transition ${n === i ? 'bg-pink-50 text-ink' : 'text-ink/65 hover:bg-mist'}`}><I size={16} className={n === i ? 'text-pink' : 'text-ink/40'} />{x.label}</button>); })}
-        <Link href="/request-demo" className="flex shrink-0 items-center gap-3 rounded-xl border border-line px-4 py-3 text-[14px] font-medium text-pink-600 transition hover:border-pink"><PlusCircle size={16} />Your workflow here</Link>
+        <Link href="/signup" className="flex shrink-0 items-center gap-3 rounded-xl border border-line px-4 py-3 text-[14px] font-medium text-pink-600 transition hover:border-pink"><PlusCircle size={16} />Your workflow here</Link>
       </div>
       <div className="card overflow-hidden">
         <div className="hero-bg relative grid items-center gap-4 p-7 sm:grid-cols-[1fr_1.35fr] sm:p-9">
@@ -42,7 +42,7 @@ export function ProblemTabs() {
         <div className="p-7 sm:p-9">
           <div className="mb-4 text-[11px] font-semibold uppercase tracking-[.12em] text-ink/45">Build on BridgeOS</div>
           <ul className="grid gap-x-8 gap-y-3 sm:grid-cols-2">{p.checks.map(c => <li key={c} className="flex items-center gap-3 text-[14px]"><CheckDot />{c}</li>)}</ul>
-          <Link href="/request-demo" className="btn-pink mt-7">Build Your Finance Solution<ArrowRight size={16} /></Link>
+          <Link href="/signup" className="btn-pink mt-7">Build Your Finance Solution<ArrowRight size={16} /></Link>
         </div>
       </div>
     </div>

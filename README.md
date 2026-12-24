@@ -48,7 +48,7 @@ Plans: Starter $47, Growth $57, Scale $97, each linked to the supplied Stripe te
 
 ## 5. What is in the box
 
-**Public site (82 generated pages):** home (10 sections incl. interactive problem tabs, story carousel, foundation tabs, solution tabs, review wall, trust grid, "idea" lead form) · pricing (3 plans, comparison table, "what would you build first?") · platform (BridgeOS, AI suite, mobile) · integrations (searchable/filterable) · 6 product pages · 4 solution pages · 10 industry pages · customer stories (+8 detail) · blog (+9) · glossary · templates · podcast/research/events · company, careers, affiliates, contact · 3-step demo request · 8 legal pages · mega-menu header with mobile drawer, 5-column footer.
+**Public site (82 generated pages):** home (10 sections incl. interactive problem tabs, story carousel, foundation tabs, solution tabs, review wall, trust grid, "idea" lead form) · pricing (3 plans, comparison table, "what would you build first?") · platform (BridgeOS, AI suite, mobile) · integrations (searchable/filterable) · 6 product pages · 4 solution pages · 10 industry pages · customer stories (+8 detail) · blog (+9) · glossary · templates · podcast/research/events · company, careers, affiliates, contact · 8 legal pages · mega-menu header with mobile drawer, 5-column footer.
 
 **Application (`/app`, protected by middleware + server layout):** dashboard (KPIs + charts) · budgets (CRUD, per-plan limits) · budget lines · actuals (manual + CSV import to Storage) · variance analysis · scenario forecasting (saved) · AI assistant · integrations · notifications · settings · billing (plan, usage, payment history, upgrade). Auth: sign-up, login, logout, forgot/reset password, email callback.
 
